@@ -5,4 +5,5 @@
 2.[Setting up Twitch.tv API Keys](https://github.com/jnstockley/BTTN/wiki/Setting-up-Twitch-API-Keys)<br>
 3.[Setting up Spontit API Keys](https://github.com/jnstockley/BTTN/wiki/Setting-up-Spontit-API-Keys)<br>
 4.[Adding Twitch.tv channels](https://github.com/jnstockley/BTTN/wiki/Adding-Channels!)<br>
-# Running Automatically 
+# Running Automatically
+1.[Using Cron or Task Scheduler](https://github.com/jnstockley/BTTN/wiki/Running-BTTN-Automatically!)
