@@ -1,0 +1,5 @@
+# Single Device Setup
+Head over to [spontit.com](https://spontit.com) and `create an account`. After creating your account you can get a `secret key` by clicking [here](https://spontit.com/secret_keys). Copy this you will need it for BTTN. After generating your secrete key download the Spontit app [here](https://spontit.com/apps). While the app is downloading head [here](https://spontit.com/profile) to find your `username`, you will need this for BTTN. Once the app is downloaded, sign in with your account you just created, and make sure to `allow notifications`. Add the API keys using using the BTTN program. This is recommend for single device notifications, since I've had issues with having the same account.
+
+# Multi-Device Setup
+Follow the steps for single device for each device you want to send notifications for. When running BTTN in setup mode, make sure to put `,` in between each secret key and username.
