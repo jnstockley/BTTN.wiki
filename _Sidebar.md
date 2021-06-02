@@ -7,3 +7,5 @@
 4. [Adding Twitch.tv channels](https://github.com/jnstockley/BTTN/wiki/Adding-Channels!)<br>
 # Running Automatically
 1. [Using Cron or Task Scheduler](https://github.com/jnstockley/BTTN/wiki/Running-BTTN-Automatically!)
+# Updating BTTN
+1. [How to update BTTN and BTTN JSON config file](https://github.com/jnstockley/BTTN/wiki/Updating-BTTN-and-JSON-Config)
