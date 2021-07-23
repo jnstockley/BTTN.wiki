@@ -19,5 +19,3 @@ If you're running into errors or submitting a bug report please have this flag e
 
 # -help
 If you're ever confused about a flag, this flag will give you a good description of each flag and how to use it
-
-## These flags are only supported in Version 1.5+
