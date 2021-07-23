@@ -1,5 +1,5 @@
 # Requirements
-1. A [twitch.tv](https://twitch.tv) account
+1. A [Twitch.TV](https://twitch.tv) account
 2. An [Alertzy](https://alertzy.app) account
 3. A computer that is always on, or on when you want to check for notifications, that has at least Java 8+ installed
 
